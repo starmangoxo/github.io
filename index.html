@@ -617,6 +617,7 @@ footer p { font-size: 10px; letter-spacing: 0.08em; color: var(--text-dim); }
       <div class="slide"><img src="AEU-2.png" alt="P1-3" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
       <div class="slide"><img src="AEU-5.jpg" alt="P1-4" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
       <div class="slide"><img src="AEU-4.jpg" alt="P1-5" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+      <div class="slide"><img src="IMG_1345.JPG" alt="P1-6" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
       <button class="slide-arrow prev" onclick="event.stopPropagation();slideNav('ss-p1',-1)">‹</button>
       <button class="slide-arrow next" onclick="event.stopPropagation();slideNav('ss-p1',1)">›</button>
     </div>
@@ -759,6 +760,54 @@ footer p { font-size: 10px; letter-spacing: 0.08em; color: var(--text-dim); }
   </div>
 </div>
 </section>
+
+<!-- PROJECT 5 -->
+<div class="proj-card">
+  <div class="proj-header" onclick="toggleProject('p5')">
+    <div>
+      <p class="proj-num">PROJECT 05</p>
+      <p class="proj-title">Love &amp;&amp; Logic</p>
+      <p class="proj-short">An interactive installation where two partners wire in their preferences to discover and compare their love languages.</p>
+      <div class="proj-toggle" id="p5-toggle">
+        <span class="arrow">›</span><span class="toggle-label"> View process</span>
+      </div>
+    </div>
+    <div class="proj-slideshow-mini" id="ss-p5">
+      <div class="slide active"><img src="L&amp;&amp;L-EMA-1.jpg" alt="Love &amp;&amp; Logic, image 1" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+      <div class="slide"><img src="L&amp;&amp;L-EMA-2.jpg" alt="Love &amp;&amp; Logic, image 2" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+      <div class="slide"><img src="L&amp;&amp;L-EMA-3.jpg" alt="Love &amp;&amp; Logic, image 3" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+      <div class="slide"><img src="L&amp;&amp;L-EMA-4.jpg" alt="Love &amp;&amp; Logic, image 4" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+      <div class="slide"><img src="L&amp;&amp;L-EMA-5.jpg" alt="Love &amp;&amp; Logic, image 5" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+      <div class="slide"><img src="L&amp;&amp;L-EMA-6.jpg" alt="Love &amp;&amp; Logic, image 6" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+      <div class="slide"><img src="L&amp;&amp;L-EMA-7.jpg" alt="Love &amp;&amp; Logic, image 7" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+      <div class="slide"><img src="L&amp;&amp;L-EMA-8.jpg" alt="Love &amp;&amp; Logic, image 8" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+      <div class="slide"><img src="L&amp;&amp;L-EMA-9.jpg" alt="Love &amp;&amp; Logic, image 9" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+      <div class="slide"><img src="L&amp;&amp;L-EMA-9.jpg" alt="Love &amp;&amp; Logic, image 10" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+      <div class="slide"><img src="L&amp;&amp;L-EMA-9.jpg" alt="Love &amp;&amp; Logic, image 11" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+      <div class="slide"><img src="L&amp;&amp;L-EMA-9.jpg" alt="Love &amp;&amp; Logic, image 12" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+      <button class="slide-arrow prev" onclick="event.stopPropagation();slideNav('ss-p5',-1)">‹</button>
+      <button class="slide-arrow next" onclick="event.stopPropagation();slideNav('ss-p5',1)">›</button>
+    </div>
+  </div>
+  <div class="proj-details" id="p5-details">
+    <p class="proj-detail-title">Overview</p>
+    <p class="proj-detail-text">An interactive two-person installation that helps partners discover and compare their love languages. Each participant makes a series of choices by wiring their preferences on a physical map, and lights reveal whether the two match.</p>
+    <p class="proj-detail-title">The problem</p>
+    <p class="proj-detail-text">Gary Chapman introduced the five love languages in 1992 to help couples understand and communicate with each other, but today the idea is often used in a self-centered way. While watching <em>Love Island</em>, I saw a couple break up over having different love languages instead of trying to meet each other’s needs. I wanted to turn that difference into a reason to talk rather than a reason to leave.</p>
+    <p class="proj-detail-title">Design process</p>
+    <p class="proj-detail-text">The experience is built around one repeated question: “Which one do you prefer more?” Each participant gets a map of statements and, over six steps, connects a wire to the heart beside the one they prefer.</p>
+    <p class="proj-detail-text">Working out the wiring took considerable time and several meetings. I checked each connection two or three times, knowing that tracing a fault later would be difficult, and managing the tangle of long wires took far longer than expected. Setting up outdoors added more challenges: wind kept knocking pieces over, a planned power connection through my neighbors fell through, and the installation had to be taken down and set up again.</p>
+    <p class="proj-detail-title">Technical system</p>
+    <ul class="proj-components">
+      <li><span class="proj-component-name">Wiring map:</span> each connection to a heart records a preference.</li>
+      <li><span class="proj-component-name">Result light:</span> after six steps, it shows each participant their love language.</li>
+      <li><span class="proj-component-name">Matching languages:</span> the surrounding pink lights turn on.</li>
+      <li><span class="proj-component-name">Different languages:</span> the lights stay off, and the pair spends five minutes discussing their answers and how to better support each other.</li>
+    </ul>
+    <p class="proj-detail-title extra-space-before">Takeaway</p>
+    <p class="proj-detail-text">A playful way to shift love languages from “what I need” to “how can I show up for you?” The build taught me not to underestimate how complex and time-consuming an idea can be. In a future version, I would refine the hearts, replace the long wires with switches, add a raised platform for participants at the end, and set it up indoors. It was draining, but I’m proud that I brought the idea to life.</p>
+  </div>
+</div>
      
 <!-- ══ SERVICES (PREV SELECTED WORK) ══ -->
 <section class="section" id="services">
